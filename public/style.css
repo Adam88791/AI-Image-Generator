@@ -1,0 +1,178 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+body {
+    background-color: #36383d;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    /* height: 1500px; */
+}
+
+.container {
+    padding: 3rem 0;
+    text-align: center;
+    border: 1px #fff solid;
+    margin: 4rem 4rem;
+    border-radius: 10px;
+    box-shadow: 0 0 15px rgba(255, 255, 255, 0.9);
+    width: 50%;
+}
+
+.container h2 {
+    color: #fff;
+    font-size: 45px;
+    text-align: center;
+}
+
+
+.container .prompt {
+    margin-top: 3rem;
+    width: auto;
+}
+
+.container .prompt input{
+    background-color: #36383d;
+    border: #fff 1px solid;
+    outline: none;
+    border-radius: 10px;
+    padding: 10px;
+    width: 50%;
+    color: #fff;
+}
+
+.container .prompt button {
+    padding: 10px;
+    margin-top: 20px;
+    border-radius: 10px;
+    border: none;
+    background-color: rgb(33, 123, 240);
+    color: #fff;
+    transition: all 0.3s ease;
+}
+
+.container .prompt button:hover {
+    background-color: rgb(88, 151, 233);
+    transform: scale(0.94);
+}
+.container .images {
+    text-align: center;
+}
+
+
+.container .images img {
+    width: 40%;
+    margin: 2rem 0;
+    border-radius: 10px;
+}
+
+.container #dobutton {
+    padding: 10px;
+    border-radius: 10px;
+    border: none;
+    background-color: rgb(33, 123, 240);
+    color: #fff;
+    transition: all 0.3s ease;
+    text-align: center;
+    justify-content: center;
+    margin: auto;
+}
+
+.container h3 {
+    color: #fff;
+    margin: 15px 0;
+}
+
+/* designe the footer */
+footer {
+    background-color: #36383d;
+    margin-top: 1rem;
+    margin-left: 1rem;
+    margin-right: 1rem;
+    width: 90%;     /* Full width */
+    padding: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px;
+    border: 1px solid rgba(255, 255, 255, 0.9);
+}
+
+footer h3 {
+    color: #fff;
+    font-size: 14px;
+    font-weight: 200;
+}
+
+footer h3 a {
+    color: red;
+}
+
+/* responsive for phones */
+
+@media (max-width: 450px) {
+    .container{
+        width: 80%;
+        margin: 3rem 1rem;
+    }
+
+    .container h2 {
+        font-size: 25px;
+    }
+
+    .container .prompt input {
+        width: 82%;
+    }
+
+    .container .images img {
+        width: 80%;
+    }
+}
+
+/* responsive for tablets */
+
+@media (max-width: 850px) {
+    .container{
+        width: 80%;
+        margin: 3rem 1rem;
+    }
+
+    .container h2 {
+        font-size: 35px;
+    }
+
+    .container .prompt input {
+        width: 82%;
+    }
+
+    .container .images img {
+        width: 80%;
+    }
+}
+
+/* responsive for large devices */
+
+@media (max-width: 1050px) {
+    .container{
+        width: 80%;
+        margin: 3rem 1rem;
+    }
+
+    .container h2 {
+        font-size: 45px;
+    }
+
+    .container .prompt input {
+        width: 82%;
+    }
+
+    .container .images img {
+        width: 80%;
+    }
+}

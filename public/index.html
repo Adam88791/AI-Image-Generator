@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./style.css">
+    <title>AI Image Generator</title>
+</head>
+<body>
+    <div class="container">
+        <!-- title -->
+        <h2>AI Image Generator</h2>
+        <!-- prompt -->
+        <div class="prompt">
+            <input type="text" id="input" placeholder="Write your prompt in English"><br>
+            <button id="button"  onclick="generateImage()">Generate</button>
+        </div>
+        <!-- results -->
+        <div class="images">
+            <img src="" id="image" alt="">
+        </div>
+        <!-- dowloand the image -->
+         <h3  style="display: none;" id="myH3">Please Wait</h3>
+        <button id="dobutton" style="display: none;">Download</button>
+    </div>
+    <footer><h3>This website is fully developed by <a href="https://www.instagram.com/adam_eeaa?igsh=M2htZ2Vmdnlyd3U3">Adam Es-salhi</a>. All rights reserved</h3></footer>
+
+
+    <script src="./script.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/gsap.min.js"></script>
+    <script>
+  gsap.to("#myH3", {
+    y: -20,           
+    duration: 0.6,      
+    repeat: -1,       
+    yoyo: true,       
+    ease: "power1.inOut"
+  });
+</script>
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-K82SS09JR0"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-K82SS09JR0');
+</script>
+</body>
+</html>
