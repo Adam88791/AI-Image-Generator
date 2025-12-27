@@ -11,7 +11,7 @@ A simple and easy-to-use tool that generates images from text prompts. Transform
 ## How to Use
 1. Clone or download this repository.
 2. Open `index.html` in your browser.
-3. Click the "Generate Quote" button to see a new quote.
+3. Click the "Generate" button to see a new quote.
 
 ## Technologies
 - HTML
